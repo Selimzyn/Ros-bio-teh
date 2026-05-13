@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль</title>
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+
+<a href="index.html" class="back-home-btn">← На главную</a>
+
+<div class="profile-page">
+    <div class="profile-card">
+        <img src="assets/avatar.png" alt="Avatar">
+        <h2 id="profileName">Пользователь</h2>
+        <p id="profileEmail">Email не указан</p>
+        <p id="subscriptionStatus" class="subscription-status"></p>
+        <p class="plan-text">Premium 1 ТБ</p>
+
+        <button id="subscribeBtn" class="subscribe-btn" type="button">Оформить подписку</button>
+
+        <div class="profile-actions">
+            <a href="dashboard.html" class="profile-action-btn primary-action">Мой диск</a>
+            <button id="logoutBtn" class="profile-action-btn secondary-action" type="button">Выйти</button>
+        </div>
+
+        <div class="profile-extra">
+            <div class="extra-item">
+                <span class="extra-label">Файлов</span>
+                <span class="extra-value" id="fileCount">0</span>
+            </div>
+            <div class="extra-item">
+                <span class="extra-label">Избранное</span>
+                <span class="extra-value" id="favoriteCount">0</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

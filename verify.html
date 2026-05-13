@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подтверждение</title>
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+<div class="auth-container">
+    <form class="auth-form" id="verifyForm">
+        <h2>Подтверждение почты</h2>
+        <p class="verify-text">
+            Мы отправили 6-значный код на вашу почту. Введите его ниже.
+        </p>
+
+        <input type="text" id="verifyCode" placeholder="123456" maxlength="6" required>
+
+        <button type="submit">Подтвердить</button>
+
+        <p>
+            Не пришёл код?
+            <a href="#" id="resendCode">Отправить заново</a>
+        </p>
+    </form>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

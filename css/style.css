@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f5f7fb;
+    color: #1f2937;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 80px;
+    background: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 32px;
+    font-weight: 800;
+    color: #246bff;
+}
+
+.logo img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+}
+
+.nav a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #1f2937;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.nav a:hover {
+    color: #246bff;
+}
+
+.profile-btn {
+    padding: 12px 20px;
+    border-radius: 12px;
+    background: #246bff;
+    color: white !important;
+}
+
+.profile-btn:hover {
+    background: #1d5be0;
+    color: white !important;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 80vh;
+    padding: 80px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 72px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    color: #6b7280;
+    margin-bottom: 40px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+}
+
+.primary-btn {
+    padding: 18px 32px;
+    border-radius: 14px;
+    background: #246bff;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.secondary-btn {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #246bff;
+    font-weight: 600;
+}
+
+.hero-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cloud-card {
+    background: white;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.small {
+    padding: 25px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 80px;
+}
+
+.feature-card {
+    background: white;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #6b7280;
+}

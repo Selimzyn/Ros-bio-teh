@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <aside class="sidebar">
+        <div class="logo">NovaDrive</div>
+        <a href="index.html" class="back-link">← На главную</a>
+
+        <ul class="menu">
+            <li class="active" data-filter="all">Мои файлы</li>
+            <li data-filter="recent">Недавние</li>
+            <li data-filter="favorites">Избранное</li>
+            <li data-filter="shared">Общий доступ</li>
+            <li data-filter="trash">Корзина</li>
+            <li onclick="location.href='profile.html'">Профиль</li>
+        </ul>
+
+        <div class="storage-box">
+            <p>Использовано</p>
+            <h3 id="storageText">0 МБ / 1 ТБ</h3>
+            <div class="progress">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="content">
+        <div id="guestMessage" class="guest-message" style="display:none;">
+            <h2>Войдите в аккаунт</h2>
+            <p>После входа вам откроется доступ к загрузке, скачиванию, изменению и удалению файлов.</p>
+            <a href="login.html" class="upload-btn">Войти в аккаунт</a>
+        </div>
+
+        <div id="dashboardContent">
+            <header class="topbar">
+                <input type="text" id="searchInput" placeholder="Поиск файлов...">
+                <label class="upload-btn" for="fileInput">+ Загрузить</label>
+                <input type="file" id="fileInput" multiple hidden>
+            </header>
+
+            <section class="upload-panel">
+                <h2>Ваше облако</h2>
+                <p>Загружай файлы, скачивай их и делись ссылкой на файл.</p>
+            </section>
+
+            <section class="files-grid" id="filesGrid">
+                <div class="empty-state">Файлов пока нет. Загрузите первый файл.</div>
+            </section>
+        </div>
+    </main>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
